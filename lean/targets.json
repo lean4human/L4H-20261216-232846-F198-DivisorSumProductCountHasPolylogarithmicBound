@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232846-F198-DivisorSumProductCountHasPolylogarithmicBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2c15587096121b0ced06da22de4ab8f9267df684a1a35ba2b75d0a346af33f57",
+      "source": {
+        "revision": "08dbb765896f0160f40821a992308adb717d0f44",
+        "path": "README.md",
+        "sha256": "c28230059680ca4ad4a0a4d8452331afcbc3e826e7befcf0e17df0a40ca8879c",
+        "authors": [
+          "T. F. Bloom"
+        ],
+        "locator": "Erdős Problems 1060, second question, asking for a fixed power of the logarithm as an upper bound",
+        "prior_credit": "T. F. Bloom is credited for the wording in the Erdős Problems entry. The entry cites Problem B11 in Richard K. Guy’s book. The original proposer and date remain unverified."
+      },
+      "reading": {
+        "en": {
+          "statement": "As $n\\to\\infty$, is $f(n)\\le(\\log n)^{O(1)}$? More explicitly, do there exist fixed real constants $A>0$ and $C>0$ and an integer $N\\ge 2$ such that every integer $n\\ge N$ satisfies the following bound?\n\n$$f(n)\\le A(\\log n)^C$$",
+          "title": "A polylogarithmic bound for the divisor-sum product count (Erdős Problem 1060, second question)",
+          "value": "This target asks whether a single exponent and multiplier give a bound in terms of the logarithm of the input for every sufficiently large input."
+        },
+        "zh": {
+          "statement": "当 $n\\to\\infty$ 时，是否有 $f(n)\\le(\\log n)^{O(1)}$？具体来说，是否存在固定的实常数 $A>0$、$C>0$ 和整数 $N\\ge 2$，使每个整数 $n\\ge N$ 都满足以下不等式？\n\n$$f(n)\\le A(\\log n)^C$$",
+          "title": "约数和乘积表示次数的多对数上界（埃尔德什第 1060 题第二问）",
+          "value": "确切提出一个统一的上界，询问能否用同一个指数和同一个系数控制所有充分大的整数的表示次数。"
+        }
+      }
+    }
+  }
 }
